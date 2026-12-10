@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>백종원 참치김치볶음밥 한그릇 뚝딱!</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/moonspam/NanumSquareNeo@1.0.0/nanumsquareneo.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        color: #18264a;
+        background-color: #f2f3f5;
+        font-family: "NanumSquare Neo", sans-serif;
+        text-align: center;
+      }
+
+      figure {
+        margin: 0;
+      }
+
+      .ingredients-section {
+        margin: 16px 30px;
+        padding: 12px 30px 24px;
+        border: 1px solid #dfe3e8;
+        background: #fff;
+      }
+
+      .ingredients-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+
+      .ingredients-header h2 {
+        margin: 0;
+        font-size: 24px;
+      }
+
+      .ingredients-header h2 span {
+        margin-left: 8px;
+        color: #bfc0c5;
+        font-family: Georgia, serif;
+        font-size: 16px;
+        font-style: italic;
+      }
+
+      .measure-guide {
+        border: 1px solid #d5d8df;
+        border-radius: 24px;
+        padding: 10px 18px;
+        background: #fff;
+        color: #1d355d;
+        font-size: 14px;
+      }
+
+      .ingredients-title {
+        margin: 0 0 12px;
+        font-size: 18px;
+        font-weight: normal;
+      }
+
+      .ingredients-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 28px;
+        border-top: 1px solid #edf0f4;
+      }
+
+      .ingredient-item {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        min-height: 58px;
+        border-bottom: 1px solid #edf0f4;
+      }
+
+      .ingredient-name {
+        font-size: 16px;
+      }
+
+      .ingredient-amount {
+        margin: 0;
+        text-align: left;
+        font-size: 16px;
+      }
+
+      .steps-section {
+        margin: 16px 30px;
+        padding: 12px 30px 24px;
+        border: 1px solid #dfe3e8;
+        background: #fff;
+      }
+
+      .steps-header {
+        margin-bottom: 20px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid #edf0f4;
+        text-align: left;
+      }
+
+      .steps-header h2 {
+        margin: 0;
+        font-size: 24px;
+      }
+
+      .steps-header h2 span {
+        margin-left: 8px;
+        color: #bfc0c5;
+        font-family: Georgia, serif;
+        font-size: 16px;
+        font-style: italic;
+      }
+
+      .steps-list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .step-item {
+        padding: 20px 0;
+        border-bottom: 1px solid #edf0f4;
+      }
+
+      .step-item:last-child {
+        border-bottom: 0;
+      }
+
+      .step-number {
+        display: inline-block;
+        margin-bottom: 12px;
+        padding: 6px 12px;
+        border-radius: 18px;
+        background: #18264a;
+        color: #fff;
+        font-size: 14px;
+        font-weight: bold;
+      }
+
+      .step-item p {
+        margin: 6px 0;
+        line-height: 1.7;
+      }
+
+      .step-item img {
+        max-width: 100%;
+        height: auto;
+        margin-top: 12px;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>백종원 참치김치볶음밥 &#127835; 레시피</h1>
+      <p>
+        주말 <strong>한끼</strong>로 제격인
+        <span style="color: red; font-weight: bold"
+          >백종원표 참치김치볶음밥</span
+        >
+        레시피!!
+      </p>
+      <figure>
+        <img
+          src="images/fried_kimchirice.png"
+          alt="참치김치볶음밥"
+          width="600"
+          height="400"
+        />
+      </figure>
+    </header>
+
+    <main>
+      <section class="ingredients-section" aria-labelledby="ingredients-heading">
+        <header class="ingredients-header">
+          <h2 id="ingredients-heading">재료 <span>Ingredients</span></h2>
+          <p class="measure-guide">ⓘ 계량법 안내</p>
+        </header>
+
+        <h3 class="ingredients-title">[재료]</h3>
+        <dl class="ingredients-grid">
+          <div class="ingredient-item">
+            <dt class="ingredient-name">김치</dt>
+            <dd class="ingredient-amount">2/3국그릇</dd>
+          </div>
+          <div class="ingredient-item">
+            <dt class="ingredient-name">참치</dt>
+            <dd class="ingredient-amount">1캔</dd>
+          </div>
+          <div class="ingredient-item">
+            <dt class="ingredient-name">대파</dt>
+            <dd class="ingredient-amount">1뿌리</dd>
+          </div>
+          <div class="ingredient-item">
+            <dt class="ingredient-name">식용유</dt>
+            <dd class="ingredient-amount">3스푼</dd>
+          </div>
+          <div class="ingredient-item">
+            <dt class="ingredient-name">간장</dt>
+            <dd class="ingredient-amount">2스푼</dd>
+          </div>
+          <div class="ingredient-item">
+            <dt class="ingredient-name">설탕</dt>
+            <dd class="ingredient-amount">1/2스푼</dd>
+          </div>
+          <div class="ingredient-item">
+            <dt class="ingredient-name">참기름</dt>
+            <dd class="ingredient-amount">약간</dd>
+          </div>
+          <div class="ingredient-item">
+            <dt class="ingredient-name">밥</dt>
+            <dd class="ingredient-amount">1공기</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="steps-section" aria-labelledby="steps-heading">
+        <header class="steps-header">
+          <h2 id="steps-heading">조리순서 <span>Steps</span></h2>
+        </header>
+
+        <ol class="steps-list">
+          <li class="step-item">
+            <article>
+              <span class="step-number">STEP 1</span>
+              <p>참치캔 1캔을 기름 제거하지 않고 팬에 함께 올려준다.</p>
+              <p>참치를 약불에 달달 볶아준다.</p>
+            </article>
+          </li>
+          <li class="step-item">
+            <article>
+              <span class="step-number">STEP 2</span>
+              <p>참치 익는 냄새가 올라오면</p>
+              <p>식용유 3스푼과 함께 대파를 넣어 볶아준다.</p>
+              <p>
+                백종원 레시피는 대부분
+                <strong>대파향을 내주는 게 중요하므로,</strong>
+              </p>
+              <p>대파향이 고소하게 올라올 때까지 볶아준다.</p>
+            </article>
+          </li>
+          <li class="step-item">
+            <article>
+              <span class="step-number">STEP 3</span>
+              <p>대파향이 올라올 때쯤 김치를 넣어서 볶아준다.</p>
+            </article>
+          </li>
+          <li class="step-item">
+            <article>
+              <span class="step-number">STEP 4</span>
+              <p>김치를 넣어 볶아주다가 설탕도 반 스푼 넣어준다.</p>
+            </article>
+          </li>
+          <li class="step-item">
+            <article>
+              <span class="step-number">STEP 5</span>
+              <p>
+                <strong
+                  >볶아준 김치를 한쪽으로 몰아준 다음, 간장 2스푼을 다른
+                  한쪽에</strong
+                >
+                <br />넣어 끓여준다.
+              </p>
+              <p>간장에서 약간 타는 냄새가 날 때까지 끓여주면 된다.</p>
+            </article>
+          </li>
+          <li class="step-item">
+            <article>
+              <span class="step-number">STEP 6</span>
+              <p>
+                다음 간장과 참치, 김치를 잘 섞어주고 고춧가루 반 스푼 이상을
+                넣어준다.
+              </p>
+              <p>고춧가루는 색감을 조금 더 예쁘게 내기 위해 넣어주는 과정이다.</p>
+            </article>
+          </li>
+          <li class="step-item">
+            <article>
+              <span class="step-number">STEP 7</span>
+              <p>밥 한 공기를 넣어주고 참기름 약간을 넣어서 함께 섞어준다.</p>
+              <p>고소한 참치 냄새가 솔솔~ 향이 정말 기가 막힌다.</p>
+              <p>이렇게 잘 섞어주면 끝!</p>
+            </article>
+          </li>
+          <li class="step-item">
+            <article>
+              <span class="step-number">STEP 8</span>
+              <p>한끼 책임지는 참치김치볶음밥 완성~</p>
+              <p>정말 간단하면서 맛있는 한 그릇 요리!</p>
+              <p>재료도 간단한데 맛까지 보장되니 이만한 가성비가 없다~</p>
+            </article>
+          </li>
+          <li class="step-item">
+            <article>
+              <span class="step-number">STEP 9</span>
+              <p>참치김치볶음밥 하나만으로도 맛있지만~!</p>
+              <p>위에 반숙 계란후라이 하나 올려주면 그야말로 극락~</p>
+              <p>많은 재료가 들어가지 않았는데도 만들기도 쉽고 맛은 보장되고~</p>
+              <p>집에 반찬 없을 때 가장 생각나는 레시피인 것 같다.</p>
+            </article>
+          </li>
+        </ol>
+      </section>
+    </main>
+  </body>
+</html>

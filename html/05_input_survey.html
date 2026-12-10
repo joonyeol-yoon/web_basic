@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>설문조사 폼</title>
+    <style>
+      .option-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .option-row p {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Survey Form</h1>
+    <form action="/test" method="POST">
+      <label for="user-name">이름:</label>
+      <input
+        type="text"
+        name="user-name"
+        id="user-name"
+        placeholder="이름을 입력하세요"
+      />
+      <div class="option-row">
+        <p>성별:</p>
+        <label>
+          <input type="radio" name="gender" value="male" />
+          남성
+        </label>
+        <label>
+          <input type="radio" name="gender" value="female" />
+          여성
+        </label>
+      </div>
+      <div class="option-row">
+        <p>좋아하는 음식:</p>
+        <label>
+          <input type="checkbox" name="food" value="korean" />
+          한식
+        </label>
+        <label>
+          <input type="checkbox" name="food" value="japanese" />
+          일식
+        </label>
+        <label>
+          <input type="checkbox" name="food" value="western" />
+          양식
+        </label>
+      </div>
+      <label for="suggestions">건의사항:</label>
+      <br />
+      <textarea
+        id="suggestions"
+        name="suggestions"
+        rows="5"
+        cols="40"
+        maxlength="200"
+        placeholder="자유롭게 건의사항을 입력해 주세요. (200자 이내)"
+      ></textarea>
+      <br />
+      <button type="submit">제출하기</button>
+      <button type="reset">초기화</button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>input</title>
+    <h2>회원가입</h2>
+    <div action="/test" method="POST">
+      <label for="user-name">이름:</label>
+      <input type="text" name="user-name" id="user-name" placeholder="이름을 입력하세요" />
+      <br>
+      <label for="user-password">비밀번호:</label>
+      <input type="password" name="user-password" id="user-password" placeholder="비밀번호를 입력하세요"/>
+      <br>
+      <label for="user-email">이메일:</label>
+      <input type="email" name="user-email" id="user-email" placeholder="이메일을 입력하세요"/>
+      <br>
+      <label for="birth-year">출생연도:</label>
+      <input type="date" name="birth-year" min="1900" max="2026"/>
+      <br>
+      <div>
+        <label>취미:</label>
+        <label><input type="checkbox" name="interests" value="sports"/>스포츠</label>
+        <label><input type="checkbox" name="interests" value="music"/>음악</label>
+        <label><input type="checkbox" name="interests" value="travel"/>여행</label>
+        <label><input type="checkbox" name="interests" value="cook"/>요리</label>
+        <label><input type="checkbox" name="interests" value="exhibition"/>전시회 감상</label>
+      </div>
+      <div>
+        <label>회원 구분:</label>
+        <label><input type="radio" name="member-type" value="personal"/>개인회원</label>
+        <label><input type="radio" name="member-type" value="company"/>사업자회원</label>
+      </div>
+      <!-- 셀렉트 박스 -->
+      <label for="region">거주지역</label>
+      <select id="region" name="region">
+        <option value="">선택하세요</option>
+        <option value="seoul" selected>서울</option>
+        <option value="busan">부산</option>
+        <option value="daegu">대구</option>
+      </select>
+      <br><label for="intro">회원가입 이유</label><br>
+      <textarea id="intro" name="intro" rows="5" cols="40" maxlength="200" placeholder="자유롭게 기입해 주세요. (200자 이내)"></textarea>
+      <br><button>전송</button>
+    </form>
+  </head>
+  <body></body>
+</html>
